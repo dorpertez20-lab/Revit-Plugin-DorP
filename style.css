@@ -1,0 +1,36 @@
+:root {
+  --bg: #F4F7FB; --card: #FFFFFF; --border: #DDE5EF; --accent: #1565C0; --accent-text: #FFFFFF;
+  --text-strong: #1A2733; --text: #37474F; --muted: #6B7A88; --code-bg: #EEF3F9;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #10151C; --card: #18202A; --border: #2A3644; --accent: #5C9DF0; --accent-text: #0B1220;
+    --text-strong: #E8EEF5; --text: #C5D0DB; --muted: #8B99A8; --code-bg: #212C38;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+  font: 16px/1.55 "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 40px 16px 24px; }
+header { margin-bottom: 24px; }
+.eyebrow { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { margin: 0 0 8px; font-size: 30px; line-height: 1.2; color: var(--text-strong); }
+.lead { margin: 0; color: var(--muted); }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px 22px; margin-bottom: 16px; }
+h2 { margin: 0 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.card p { margin: 0 0 8px; }
+.card p:last-child { margin-bottom: 0; }
+ol { margin: 0; padding-inline-start: 22px; }
+li { margin-bottom: 6px; }
+.button { display: inline-block; background: var(--accent); color: var(--accent-text); text-decoration: none;
+  font-weight: 600; padding: 12px 20px; border-radius: 6px; margin-bottom: 12px; }
+.button:hover, .button:focus-visible { filter: brightness(1.08); }
+.button:focus-visible { outline: 2px solid var(--text-strong); outline-offset: 2px; }
+.meta { color: var(--muted); font-size: 14px; }
+.hash span { display: block; font-size: 12px; color: var(--muted); }
+code { font-family: Consolas, "Cascadia Mono", ui-monospace, monospace; font-size: 13px; background: var(--code-bg);
+  padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.hash code { display: block; padding: 8px 10px; margin-top: 4px; }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 16px 32px; }
