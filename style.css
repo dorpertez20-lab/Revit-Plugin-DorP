@@ -33,4 +33,6 @@ li { margin-bottom: 6px; }
 code { font-family: Consolas, "Cascadia Mono", ui-monospace, monospace; font-size: 13px; background: var(--code-bg);
   padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
 .hash code { display: block; padding: 8px 10px; margin-top: 4px; }
+.revit { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 14px; }
+h3 { margin: 0 0 10px; font-size: 18px; color: var(--text-strong); }
 footer { text-align: center; color: var(--muted); font-size: 13px; padding: 8px 16px 32px; }
